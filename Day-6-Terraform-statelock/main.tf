@@ -11,3 +11,7 @@ resource "aws_subnet" "name" {
     Name = "test-subnet"
   }
 }
+
+resource "aws_s3_bucket" "terraform_state" {
+  bucket = "buckt-for-terraform"
+}
